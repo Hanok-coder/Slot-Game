@@ -4,9 +4,9 @@
 
 - Instructions to Run WebGL Build
 
-  it contains a index.html file which can be run through local python server after u install temp and build files of the game from it git riop or the file than i have mailed you on hr@underpinservices.in
+  it contains a index.html file which can be run through local python server after u install temp and build files of the game from it git ripo or the file than i have   mailed you on hr@underpinservices.in
 
-  you can also play it directly on itch.io via a like on your mail and this one too(https://blaze-haze.itch.io/slot-casino).  
+  you can also play it directly on itch.io via a link on your mail and this one too-(https://blaze-haze.itch.io/slot-casino).  
 
 - Game Controls
 
